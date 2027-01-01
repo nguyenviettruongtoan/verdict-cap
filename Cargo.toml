@@ -1,0 +1,6 @@
+[package]
+name = "verdict-cap"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Variance-budgeted control variates for finite AI evaluation panels"
